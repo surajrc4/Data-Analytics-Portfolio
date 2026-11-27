@@ -1,4 +1,4 @@
-# Olist – ECommerce Store Analysis
+# Olist – Ecommerce Store Analysis
 
 Analysis of the Brazilian Olist marketplace covering sales, customers, sellers, delivery performance, reviews and payments, with SQL plus Excel, Power BI and Tableau dashboards.
 
