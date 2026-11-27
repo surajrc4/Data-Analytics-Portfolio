@@ -58,7 +58,7 @@ data-analytics-portfolio/
 ## 📄 Data sources & credits
 
 - **Adventure Works** – Microsoft sample data warehouse (AdventureWorksDW).
-- **Olist** – [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (Kaggle, CC BY-NC-SA 4.0).
+- **Olist** – Brazilian E-Commerce Public Dataset by Olist (Kaggle, CC BY-NC-SA 4.0).
 
 Data belongs to its respective owners; it is included here for educational/portfolio purposes only.
 
