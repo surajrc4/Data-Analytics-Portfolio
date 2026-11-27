@@ -2,7 +2,7 @@
 
 Analysis of Adventure Works internet sales: revenue, profit, products, customers and regions, delivered as SQL queries plus Excel, Power BI and Tableau dashboards.
 
-![Power BI Dashboard](images/powerbi_dashboard.png)
+![Power BI Dashboard](Projects/Adventure Works Sales Analysis/PowerBI/Adventure Works_PowerBI_Dashboard.png)
 
 ## 🎯 Business questions
 
