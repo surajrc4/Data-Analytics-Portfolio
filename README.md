@@ -4,8 +4,8 @@ End-to-end analytics projects that take raw data through **SQL → Excel → Pow
 
 | Project | Domain | Dataset | Headline KPIs |
 |---|---|---|---|
-| [Adventure Works Sales Analysis](projects/adventure-works-sales-analysis) | Retail / Internet sales | AdventureWorks DW (star schema) | $29.36M sales · $12.08M profit · 41.15% margin · 28K orders |
-| [Olist E-Commerce Analysis](projects/olist-ecommerce-analysis) | Brazilian marketplace | Olist public dataset (9 tables) | $13.6M sales · 96K customers · 3,095 sellers · 4.1 avg rating |
+| [Adventure Works Sales Analysis](https://github.com/surajrc4/Data-Analytics-Portfolio/tree/main/Projects/Adventure%20Works%20Sales%20Analysis) | Retail / Internet sales | AdventureWorks DW (star schema) | $29.36M sales · $12.08M profit · 41.15% margin · 28K orders |
+| [Olist E-Commerce Analysis](https://github.com/surajrc4/Data-Analytics-Portfolio/tree/main/Projects/Olist%20E-Commerce%20Sales%20Analysis) | Brazilian marketplace | Olist public dataset (9 tables) | $13.6M sales · 96K customers · 3,095 sellers · 4.1 avg rating |
 
 ## 🧰 Tools & skills
 
@@ -17,10 +17,10 @@ End-to-end analytics projects that take raw data through **SQL → Excel → Pow
 ## 🖼️ Dashboard previews
 
 ### Adventure Works – Power BI
-![Adventure Works Power BI](projects/adventure-works-sales-analysis/images/powerbi_dashboard.png)
+![Adventure Works Power BI](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Adventure%20Works%20Sales%20Analysis/Images/Adventure%20Works_PowerBI_Dashboard.png)
 
 ### Olist – Power BI
-![Olist Power BI](projects/olist-ecommerce-analysis/images/powerbi_dashboard.png)
+![Olist Power BI](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist%20E-Commerce%20Sales%20Analysis/Images/Olist%20E-commerce_PowerBI_Dashboard.png)
 
 ## 📁 Repository structure
 
