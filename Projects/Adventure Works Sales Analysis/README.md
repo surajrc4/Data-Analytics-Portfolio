@@ -65,7 +65,7 @@ SELECT * FROM Fact_Sales_New;
 
 | Tool | File | Preview |
 |---|---|---|
-| Excel | `excel/adventure_works_dashboard.xlsx` | `images/excel_dashboard.png` |
+| Excel | `[excel/adventure_works_dashboard.xlsx]([url](https://github.com/surajrc4/Data-Analytics-Portfolio/raw/refs/heads/main/Projects/Adventure%20Works%20Sales%20Analysis/Excel/Adventure%20Works%20Sales%20Analysis.xlsx?download=)` | `images/excel_dashboard.png`[](url) |
 | Power BI | `powerbi/adventure_works_dashboard.pbix` | `images/powerbi_dashboard.png` |
 | Tableau | `tableau/adventure_works_dashboard.twbx` | `images/tableau_dashboard.png` |
 
