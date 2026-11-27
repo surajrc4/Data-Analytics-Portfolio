@@ -20,11 +20,11 @@ Analysis of Adventure Works internet sales: revenue, profit, products, customers
 
 ## 🔎 Key observations
 
-- **2013 was the peak year** at ~$16.35M, far ahead of 2011 ($7.08M) and 2012 ($5.84M). 2010 and 2014 hold only partial data (~$0.04–0.05M).
-- **Q4 is the strongest quarter** (~31% of sales); Q1 is the weakest (~19%).
-- **Australia is the top region** (~$9.06M), followed by Southwest US (~$5.72M).
+- **2013 was the peak year** at $16.35M, far ahead of 2011 ($7.08M) and 2012 ($5.84M). 2010 and 2014 hold only partial data ($0.04–0.05M).
+- **Q4 is the strongest quarter** (31% of sales); Q1 is the weakest (19%).
+- **Australia is the top region** ($9.06M), followed by Southwest US ($5.72M).
 - **Top-selling products** are Mountain-200 variants (Black/Silver).
-- Sales exceed production cost in every full year, giving a ~41% margin.
+- Sales exceed production cost in every full year, giving a 41% margin.
 
 ## 🗂️ Data
 
