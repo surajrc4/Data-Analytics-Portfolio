@@ -73,7 +73,7 @@ Filters: Year, Month, Quarter, Customer State.
 </details>
 
 ## 🙏 Credit
-Dataset: [Olist Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) on Kaggle (CC BY-NC-SA 4.0).
+Dataset: Olist Brazilian E-Commerce Public Dataset on Kaggle (CC BY-NC-SA 4.0).
 
 ## 🛠️ Tools
 MySQL · Excel · Power BI · Tableau
