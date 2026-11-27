@@ -65,9 +65,9 @@ SELECT * FROM Fact_Sales_New;
 
 | Tool | File | Preview |
 |---|---|---|
-| Excel | [Download Excel Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/raw/refs/heads/main/Projects/Adventure%20Works%20Sales%20Analysis/Excel/Adventure%20Works%20Sales%20Analysis.xlsx?download=) | `images/excel_dashboard.png` |
-| Power BI | `powerbi/adventure_works_dashboard.pbix` | `images/powerbi_dashboard.png` |
-| Tableau | `tableau/adventure_works_dashboard.twbx` | `images/tableau_dashboard.png` |
+| Excel | [Download Excel Dashboard File](https://github.com/surajrc4/Data-Analytics-Portfolio/raw/refs/heads/main/Projects/Adventure%20Works%20Sales%20Analysis/Excel/Adventure%20Works%20Sales%20Analysis.xlsx?download=) | [Preview Excel Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Adventure%20Works%20Sales%20Analysis/Images/Adventure%20Works_Excel_Dashboard.png) |
+| Power BI | [Download Power BI Dashboard File](https://github.com/surajrc4/Data-Analytics-Portfolio/raw/refs/heads/main/Projects/Adventure%20Works%20Sales%20Analysis/PowerBI/Adventure%20Works%20Sales%20Analysis.pbix?download=) | [Preview Power BI Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Adventure%20Works%20Sales%20Analysis/Images/Adventure%20Works_PowerBI_Dashboard.png) |
+| Tableau | [Download Tableau Dashboard File](https://github.com/surajrc4/Data-Analytics-Portfolio/raw/refs/heads/main/Projects/Adventure%20Works%20Sales%20Analysis/Tableau/Adventure%20Works%20Sales%20Analysis.twbx?download=) | [Preview Tableau Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Adventure%20Works%20Sales%20Analysis/Images/Adventure%20Works_Tableau_Dashboard.png) |
 
 Interactive filters: Year, Month, Quarter, Product Category, Region.
 
