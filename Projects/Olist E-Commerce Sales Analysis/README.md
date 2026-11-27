@@ -64,12 +64,12 @@ Filters: Year, Month, Quarter, Customer State.
 
 <details><summary>Excel dashboard</summary>
 
-![Excel](images/excel_dashboard.png)
+![Excel](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist%20E-Commerce%20Sales%20Analysis/Images/Olist%20E-commerce_Excel_Dashboard.png)
 </details>
 
 <details><summary>Tableau dashboard</summary>
 
-![Tableau](images/tableau_dashboard.png)
+![Tableau](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist%20E-Commerce%20Sales%20Analysis/Images/Olist%20E-commerce_Tableau_Dashboard.png)
 </details>
 
 ## 🙏 Credit
