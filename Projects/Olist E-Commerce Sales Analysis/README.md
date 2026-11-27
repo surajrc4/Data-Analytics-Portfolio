@@ -2,7 +2,7 @@
 
 Analysis of the Brazilian Olist marketplace covering sales, customers, sellers, delivery performance, reviews and payments, with SQL plus Excel, Power BI and Tableau dashboards.
 
-![Power BI Dashboard](images/powerbi_dashboard.png)
+![Power BI Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist%20E-Commerce%20Sales%20Analysis/Images/Olist%20E-commerce_PowerBI_Dashboard.png)
 
 ## 🎯 Business questions
 
@@ -56,9 +56,9 @@ MySQL script with 6 KPI queries and 5 chart queries (joins, `DATEDIFF`, `CASE`, 
 
 | Tool | File | Preview |
 |---|---|---|
-| Excel | `excel/olist_dashboard.xlsx` | `images/excel_dashboard.png` |
-| Power BI | `powerbi/olist_dashboard.pbix` | `images/powerbi_dashboard.png` |
-| Tableau | `tableau/olist_dashboard.twbx` | `images/tableau_dashboard.png` |
+| Excel | [Download Excel Dashboard File](https://github.com/surajrc4/Data-Analytics-Portfolio/raw/refs/heads/main/Projects/Olist%20E-Commerce%20Sales%20Analysis/Excel/Olist%20E-Commerce%20Sales%20Analysis.xlsx?download=) | [Preview Excel Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist%20E-Commerce%20Sales%20Analysis/Images/Olist%20E-commerce_Excel_Dashboard.png) |
+| Power BI | [Download Power BI Dashboard File](https://github.com/surajrc4/Data-Analytics-Portfolio/raw/refs/heads/main/Projects/Olist%20E-Commerce%20Sales%20Analysis/PowerBI/Olist%20E-Commerce%20Sales%20Analysis.pbix?download=) | [Preview Power BI Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist%20E-Commerce%20Sales%20Analysis/Images/Olist%20E-commerce_PowerBI_Dashboard.png) |
+| Tableau | [Download Tableau Dashboard File](https://github.com/surajrc4/Data-Analytics-Portfolio/raw/refs/heads/main/Projects/Olist%20E-Commerce%20Sales%20Analysis/Tableau/Olist%20E-Commerce%20Sales%20Analysis.twbx?download=) | [Preview Tableau Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist%20E-Commerce%20Sales%20Analysis/Images/Olist%20E-commerce_Tableau_Dashboard.png) |
 
 Filters: Year, Month, Quarter, Customer State.
 
