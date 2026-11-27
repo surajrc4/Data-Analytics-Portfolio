@@ -64,4 +64,4 @@ Data belongs to its respective owners; it is included here for educational/portf
 
 ## 👤 Author
 
-**Suraj Raghunath Chavan** · [LinkedIn](https://linkedin.com/in/surajrc4) · [Email](surajrc4@gmail.com)
+**Suraj Chavan** · *SurajRC4* · [LinkedIn](https://linkedin.com/in/surajrc4) · [Email](surajrc4@gmail.com)
