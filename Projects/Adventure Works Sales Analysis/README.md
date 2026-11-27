@@ -2,7 +2,7 @@
 
 Analysis of Adventure Works internet sales: revenue, profit, products, customers and regions, delivered as SQL queries plus Excel, Power BI and Tableau dashboards.
 
-![Power BI Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Adventure%20Works%20Sales%20Analysis/Images/Adventure%20Works_Excel_Dashboard.png)
+![Power BI Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Adventure%20Works%20Sales%20Analysis/Images/Adventure%20Works_PowerBI_Dashboard.png)
 
 ## 🎯 Business questions
 
@@ -73,12 +73,12 @@ Interactive filters: Year, Month, Quarter, Product Category, Region.
 
 <details><summary>Excel dashboard</summary>
 
-![Excel](images/excel_dashboard.png)
+![Excel](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Adventure%20Works%20Sales%20Analysis/Images/Adventure%20Works_Excel_Dashboard.png)
 </details>
 
 <details><summary>Tableau dashboard</summary>
 
-![Tableau](images/tableau_dashboard.png)
+![Tableau](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Adventure%20Works%20Sales%20Analysis/Images/Adventure%20Works_Tableau_Dashboard.png)
 </details>
 
 ## 🛠️ Tools
