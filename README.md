@@ -4,8 +4,8 @@ End-to-end analytics projects that take raw data through **SQL → Excel → Pow
 
 | # | Project | Domain | Dataset | Headline KPIs |
 |---|---------|---------|---------|---------------|
-| 1 | [Adventure Works Sales Analysis](https://github.com/surajrc4/Data-Analytics-Portfolio/tree/main/Projects/Adventure%20Works%20Sales%20Analysis) | Retail / Internet Sales | AdventureWorks DW (Star Schema) | $29.36M Sales · $12.08M Profit · 41.15% Margin · 28K Orders |
-| 2 | [Olist E-Commerce Analysis](https://github.com/surajrc4/Data-Analytics-Portfolio/tree/main/Projects/Olist%20E-Commerce%20Sales%20Analysis) | Brazilian Marketplace | Olist Public Dataset (9 Tables) | $13.6M Sales · 96K Customers · 3,095 Sellers · 4.1 Avg Rating |
+| 1 | [Adventure Works Sales Analysis](https://github.com/surajrc4/Data-Analytics-Portfolio/tree/main/Projects/AdventureWorks-Sales-Analysis) | Retail / Internet Sales | AdventureWorks DW (Star Schema) | $29.36M Sales · $12.08M Profit · 41.15% Margin · 28K Orders |
+| 2 | [Olist E-Commerce Analysis](https://github.com/surajrc4/Data-Analytics-Portfolio/tree/main/Projects/Olist-ECommerce-Sales-Analysis) | Brazilian Marketplace | Olist Public Dataset (9 Tables) | $13.6M Sales · 96K Customers · 3,095 Sellers · 4.1 Avg Rating |
 
 ## 🧰 Tools & skills
 
@@ -17,10 +17,10 @@ End-to-end analytics projects that take raw data through **SQL → Excel → Pow
 ## 🖼️ Dashboard previews
 
 ### Adventure Works – Power BI
-![Adventure Works Power BI](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Adventure%20Works%20Sales%20Analysis/Images/Adventure%20Works_PowerBI_Dashboard.png)
+![Adventure Works Power BI](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-PowerBI-Dashboard.png)
 
 ### Olist – Power BI
-![Olist Power BI](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist%20E-Commerce%20Sales%20Analysis/Images/Olist%20E-commerce_PowerBI_Dashboard.png)
+![Olist Power BI](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-PowerBI-Dashboard.png)
 
 ## 📁 Repository structure
 
@@ -50,7 +50,7 @@ data-analytics-portfolio/
 1. Clone the repo (**install [Git LFS](https://git-lfs.com) first** – several files exceed 50 MB):
    ```bash
    git lfs install
-   git clone https://github.com/<your-username>/data-analytics-portfolio.git
+   git clone https://github.com/surajrc4/data-analytics-portfolio.git
    ```
 2. Open a project folder and follow its README.
 3. Open `.pbix` in Power BI Desktop, `.twbx` in Tableau Desktop/Public, `.xlsx` in Excel.
