@@ -71,7 +71,7 @@ SELECT * FROM Fact_Sales_New;
 
 Interactive filters: Year, Month, Quarter, Product Category, Region.
 
-<details><summary>Excel dashboard</summary>
+<details>Excel dashboard
 
 ![Excel](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-Excel-Dashboard.png)
 </details>
