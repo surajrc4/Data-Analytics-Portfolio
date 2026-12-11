@@ -2,7 +2,7 @@
 
 **File:** `olist_dashboard.pbix` (~68 MB, tracked with Git LFS)
 
-![Power BI dashboard](../images/powerbi_dashboard.png)
+![Power BI Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/PowerBI/Olist-Ecommerce-PowerBI-Dashboard.png)
 
 ## Requirements
 
