@@ -2,7 +2,7 @@
 
 **File:** `olist_dashboard.twbx` (packaged workbook with data extract, ~24 MB; tracked with Git LFS)
 
-![Tableau dashboard](../images/tableau_dashboard.png)
+![Tableau Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Tableau/Olist-Ecommerce-Tableau-Dashboard.png)
 
 ## Requirements
 
