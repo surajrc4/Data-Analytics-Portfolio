@@ -2,11 +2,11 @@
 
 MySQL queries that reproduce the dashboard KPIs and charts directly from the database.
 
-**File:** [`adventure_works_analysis.sql`](adventure_works_analysis.sql)
+**File:** [`AdventureWorks-Sales-Analysis.sql`](Projects/AdventureWorks-Sales-Analysis/SQL/AdventureWorks-Sales-Analysis.sql)
 
 ## Setup
 
-1. Create a schema called `adventureworks` and import the tables from [`../data`](../data) (MySQL Workbench → *Table Data Import Wizard*, or convert the sheets to CSV first).
+1. Create a schema called `adventureworks` and import the tables from [Datasets](https://github.com/surajrc4/Data-Analytics-Portfolio/tree/main/Projects/AdventureWorks-Sales-Analysis/Datasets) (MySQL Workbench → *Table Data Import Wizard*, or convert the sheets to CSV first).
 2. Use these table names, because the script refers to them:
 
 | Source file | Table name used in the script |
