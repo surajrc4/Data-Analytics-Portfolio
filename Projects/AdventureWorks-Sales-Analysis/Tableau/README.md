@@ -1,8 +1,8 @@
 # 🟣 Adventure Works – Tableau Dashboard
 
-**File:** `adventure_works_dashboard.twbx` (packaged workbook with data extract, ~2 MB; tracked with Git LFS)
+**File:** [`AdventureWorks-Sales-Analysis.twbx`](https://github.com/surajrc4/Data-Analytics-Portfolio/tree/main/Projects/AdventureWorks-Sales-Analysis/Tableau) (packaged workbook with data extract, ~2 MB; tracked with Git LFS)
 
-![Tableau dashboard](../images/tableau_dashboard.png)
+![Tableau Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Tableau/AdventureWorks-Tableau-Dashboard.png))
 
 ## Requirements
 
