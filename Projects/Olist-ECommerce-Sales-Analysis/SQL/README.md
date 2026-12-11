@@ -2,12 +2,12 @@
 
 MySQL queries for the dashboard KPI cards and charts.
 
-**File:** [`olist_analysis.sql`](olist_analysis.sql)
+**File:** [`Olist-ECommerce-Sales-Analysis.sql`]
 
 ## Setup
 
 1. Create a schema called `olist`.
-2. Import the CSVs from [`../data`](../data) using these table names:
+2. Import the CSVs from [`../data`](https://github.com/surajrc4/Data-Analytics-Portfolio/tree/main/Projects/Olist-ECommerce-Sales-Analysis/Datasets) using these table names:
 
 | CSV file | Table name used in the script |
 |---|---|
