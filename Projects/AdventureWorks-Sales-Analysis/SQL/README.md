@@ -2,7 +2,7 @@
 
 MySQL queries that reproduce the dashboard KPIs and charts directly from the database.
 
-**File:** [`AdventureWorks-Sales-Analysis.sql`](Projects/AdventureWorks-Sales-Analysis/SQL/AdventureWorks-Sales-Analysis.sql)
+**File:** [`AdventureWorks-Sales-Analysis.sql`](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/SQL/AdventureWorks-Sales-Analysis.sql)
 
 ## Setup
 
