@@ -2,6 +2,8 @@
 
 Analysis of the Brazilian Olist marketplace covering sales, customers, sellers, delivery performance, reviews and payments, with SQL plus Excel, Power BI and Tableau dashboards.
 
+<summary>Power BI Dashboard</summary>
+
 ![Power BI Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-PowerBI-Dashboard.png)
 
 ## 🎯 Business questions
@@ -62,12 +64,12 @@ MySQL script with 6 KPI queries and 5 chart queries (joins, `DATEDIFF`, `CASE`, 
 
 Filters: Year, Month, Quarter, Customer State.
 
-<details><summary>Excel dashboard</summary>
+<summary>Excel Dashboard</summary>
 
 ![Excel](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-Excel-Dashboard.png)
 </details>
 
-<details><summary>Tableau dashboard</summary>
+<summary>Tableau Dashboard</summary>
 
 ![Tableau](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-Tableau-Dashboard.png)
 </details>
