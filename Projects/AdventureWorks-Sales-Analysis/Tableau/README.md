@@ -2,7 +2,7 @@
 
 **File:** `AdventureWorks-Sales-Analysis.twbx` (packaged workbook with data extract, ~2 MB; tracked with Git LFS)
 
-![Tableau Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Tableau/AdventureWorks-Tableau-Dashboard.png))
+![Tableau Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Tableau/AdventureWorks-Tableau-Dashboard.png)
 
 ## Requirements
 
