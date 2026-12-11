@@ -40,6 +40,6 @@ customers ─< orders >─ order_items >─ products >─ product_category_name_
 ## Tips
 
 - Use the filter panel to explore a single state or year; the cards and charts all react.
-- The numbers here match the SQL queries. See the [SQL README](../sql/README.md#why-the-dashboard-totals-differ) for how they differ from the Excel and Tableau versions.
+- The numbers here match the SQL queries. See the [SQL README](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/SQL/README.md#why-the-dashboard-totals-differ) for how they differ from the Excel and Tableau versions.
 
 Back to the [project README](../README.md).
