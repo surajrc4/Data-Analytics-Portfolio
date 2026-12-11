@@ -1,10 +1,8 @@
 # 📗 Olist – Excel Dashboard
 
-**File:** `olist_dashboard.xlsx` (~184 MB, tracked with Git LFS)
+**File:** `Olist-ECommerce-Sales-Analysis.xlsx` (~184 MB, tracked with Git LFS)
 
-![Excel dashboard](../images/excel_dashboard.png)
-
-> ⚠️ At ~184 MB this exceeds GitHub's 100 MB normal limit. Use Git LFS, or host the file externally and link it here (see [`docs/GITHUB_SETUP.md`](../../../docs/GITHUB_SETUP.md)).
+![Excel Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Excel/Olist-Ecommerce-Excel-Dashboard.png)
 
 ## What's inside
 
